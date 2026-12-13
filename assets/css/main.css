@@ -515,3 +515,6 @@ footer{ padding:2.2rem 0; text-align:center; font-family:var(--mono); font-size:
   background:var(--coral);
   transform:translate(-50%,-50%) scale(1.1);
 }
+/* Show the whole cover image, uncropped */
+.project-card-full .project-media.project-media-full{ aspect-ratio:auto; }
+.project-media.project-media-full img{ width:100%; height:auto; object-fit:contain; }
